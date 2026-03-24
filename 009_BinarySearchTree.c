@@ -1,3 +1,6 @@
+//
+// Created by Oskar on 24.03.2025.
+//
 
 #include <stdio.h>
 #include <stdlib.h>

@@ -1,3 +1,7 @@
+//
+// Created by Oskar on 15.05.2025.
+//
+
 
 #include <stdio.h>
 #include <math.h>
